@@ -5,6 +5,7 @@
 <h3 align="center">
   Quantum Machine Learning | Web Developer
 </h3>
+
 - Learning **Quantum Machine Learning & Quantum Computing**
 
 - Deepening expertise in **Python**
