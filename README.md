@@ -3,17 +3,11 @@
 </h1>
 
 <h3 align="center">
-  Cloud Computation & DevOps | Web Developer
+  Quantum Machine Learning | Web Developer
 </h3>
+- Learning **Quantum Machine Learning & Quantum Computing**
 
-- Currently working on MATRIMAA as a Web Developer
-
-- Research study on **Quantum Computation**
-
-- Deepening expertise in **Java & Python**
-
-- Learning **Cloud Computation**
-
+- Deepening expertise in **Python**
 <h3 align="left">Connect with me:</h3>
 
 <p align="left">
