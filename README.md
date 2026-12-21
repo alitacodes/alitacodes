@@ -21,14 +21,6 @@
 <img src="https://skillicons.dev/icons?i=instagram&theme=light" height="45" />
 </a>
 
-<a href="https://leetcode.com/_sneha_mandal_" target="_blank">
-<img src="https://cdn.simpleicons.org/leetcode/FFA116" height="45" style="background-color:white;border-radius:10px;padding:5px;" />
-</a>
-
-<a href="https://auth.geeksforgeeks.org/user/snehamandal" target="_blank">
-<img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" height="45" style="background-color:white;border-radius:10px;padding:5px;" />
-</a>
-
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
